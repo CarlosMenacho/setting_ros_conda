@@ -29,3 +29,11 @@ cd $CONDA_PREFIX/lib
 mv libstdc++.so.6 libstdc++.so.6.bak
 ln -s /usr/lib/x86_64-linux-gnu/libstdc++.so.6 $CONDA_PREFIX/lib/libstdc++.so.6
 ```
+
+
+Extra: 
+Add this line to .bashrc
+```sh
+export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:$LD_LIBRARY_PATH
+```
+
